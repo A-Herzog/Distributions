@@ -85,7 +85,6 @@ function start() {
         setTimeout(()=>{
           selectDistribution(distribution,distributionArea);
           setPermaLinkLoadingDone();
-          distribution.updatePermaLink();
         },100);
       }
     });

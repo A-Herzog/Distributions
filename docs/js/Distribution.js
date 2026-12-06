@@ -583,10 +583,7 @@ class ProbabilityDistribution {
    * Updates the permalink outside the distribution panel area
    */
   updatePermaLink() {
-    if (!permaLinkLoadingDone) {
-      setTimeout(()=>this.updatePermaLink(),200);
-      return;
-    }
+    if (!permaLinkLoadingDone) return;
 
     if (typeof(PermaLink)=='undefined') return;
     let distShortName=this.constructor.name;
